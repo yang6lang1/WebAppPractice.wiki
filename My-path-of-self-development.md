@@ -1,0 +1,1 @@
+2017 April - Learning Full-stack web development. AngularJS, NodeJS/ExpressJS, MongoDB
