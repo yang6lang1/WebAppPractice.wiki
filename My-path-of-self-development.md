@@ -7,4 +7,4 @@
 
 2019 Feb:<br/>
 - Learning react-redux: https://www.valentinog.com/blog/redux/<br/>
-- *Free redux book*: https://read.reduxbook.com/<br/>
+- <b>Free redux book</b>: https://read.reduxbook.com/<br/>
