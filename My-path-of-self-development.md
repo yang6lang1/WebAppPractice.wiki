@@ -8,3 +8,4 @@
 2019 Feb:<br/>
 - Learning react-redux: https://www.valentinog.com/blog/redux/<br/>
 - <b>Free redux book</b>: https://read.reduxbook.com/<br/>
+- First MERN app: https://medium.com/javascript-in-plain-english/full-stack-mongodb-react-node-js-express-js-in-one-simple-app-6cc8ed6de274 <br/>
