@@ -11,3 +11,4 @@
 - First MERN app: https://medium.com/javascript-in-plain-english/full-stack-mongodb-react-node-js-express-js-in-one-simple-app-6cc8ed6de274 <br/>
 - React tutorial (Implemented a tic-tac-toe game with <b>undo redo!!!</b>): https://reactjs.org/tutorial/tutorial.html <br/>
 - Approaches to use CSS in React App: https://hackernoon.com/styling-react-with-css-9f6cef1823cc <br/>
+- A login page built by react: http://jasonwatmore.com/post/2017/09/16/react-redux-user-registration-and-login-tutorial-example <br/>
